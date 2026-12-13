@@ -1,0 +1,42 @@
+# ---- 运行时缓存 / 用户数据（不发布） ----
+.*.swp
+.*.swo
+._*
+.DS_Store
+/ImgCache/
+/Backup_rar/
+/Debug/
+/debug/
+/upload/
+/avatar/
+/.idea/
+.svn/
+*.orig
+*.aps
+*.APS
+*.chm
+*.exp
+*.pdb
+*.rar
+*.mo
+*.po
+*.pot
+.smbdelete*
+*.sublime*
+.sass-cache
+config.rb
+prepros.config
+node_modules/
+tools/tmp/
+usr/uploads/
+usr/*.db
+usr/*.sqlite
+logs/
+*.log
+
+# ---- 内部工作记忆（绝不发布） ----
+.workbuddy/
+
+# ---- 整合包发布：插件 / 主题 / 脱敏配置模板均需纳入版本控制 ----
+# config.inc.php 已脱敏（占位符），作为开箱即用模板保留
+# usr/plugins/* 与 usr/themes/* 为整合包核心组件，需发布

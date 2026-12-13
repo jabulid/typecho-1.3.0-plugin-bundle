@@ -1,0 +1,169 @@
+/* dashang for Typecho — 前台样式 */
+
+/* 文章内按钮容器 */
+.dashang-wrap {
+    position: relative;
+    display: inline-block;
+}
+
+/* 文章内打赏按钮 */
+.dashang-btn {
+    display: inline-block;
+    padding: 8px 26px;
+    border: none;
+    border-radius: 20px;
+    font-size: 15px;
+    color: #fff;
+    background: #ff6b35;
+    cursor: pointer;
+    transition: opacity .15s, transform .15s;
+}
+
+.dashang-btn:hover {
+    opacity: .88;
+    transform: translateY(-1px);
+}
+
+/* 悬浮按钮容器（fixed 定位） */
+.dashang-float-wrap {
+    position: fixed;
+    bottom: 90px;
+    z-index: 99990;
+}
+
+.dashang-float-right-bottom {
+    right: 20px;
+}
+
+.dashang-float-left-bottom {
+    left: 20px;
+}
+
+.dashang-float-right-top {
+    right: 20px;
+    top: 90px;
+    bottom: auto;
+}
+
+.dashang-float-left-top {
+    left: 20px;
+    top: 90px;
+    bottom: auto;
+}
+
+/* 悬浮打赏按钮（圆形，不再 fixed，由外层 wrap 定位） */
+.dashang-float {
+    width: 48px;
+    height: 48px;
+    line-height: 48px;
+    text-align: center;
+    border: none;
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+    background: #ff6b35;
+    box-shadow: 0 4px 14px rgba(255, 107, 53, .45);
+    cursor: pointer;
+    user-select: none;
+    transition: transform .15s;
+}
+
+.dashang-float:hover {
+    transform: scale(1.08);
+}
+
+/* 弹出层 popover（位置由 JS 动态计算） */
+.dashang-popover {
+    width: 260px;
+    max-width: calc(100vw - 16px);
+    padding: 16px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, .22);
+    text-align: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+.dashang-pop-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.dashang-pop-tip {
+    font-size: 12px;
+    color: #999;
+    margin-bottom: 12px;
+}
+
+/* 收款码 tab */
+.dashang-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.dashang-tab {
+    padding: 4px 13px;
+    border: 1px solid #e5e5e5;
+    border-radius: 15px;
+    font-size: 13px;
+    color: #666;
+    background: #fafafa;
+    cursor: pointer;
+}
+
+.dashang-tab.active {
+    color: #fff;
+    background: #ff6b35;
+    border-color: #ff6b35;
+}
+
+/* 收款码面板：显式居中，避免被主题全局 img / text-align 规则带偏 */
+.dashang-pane {
+    text-align: center;
+}
+
+/* 收款码图片 */
+.dashang-qrcode {
+    display: block;
+    margin: 0 auto;
+    width: 190px;
+    height: 190px;
+    object-fit: contain;
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+}
+
+/* 前端生成的收款码 canvas/img */
+.dashang-qr-canvas {
+    display: block;
+    margin: 0 auto;
+    line-height: 0;
+    text-align: center;
+}
+
+.dashang-qr-canvas img,
+.dashang-qr-canvas canvas {
+    display: block;
+    margin: 0 auto;
+    width: 190px;
+    height: 190px;
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+}
+
+.dashang-qrcode-label {
+    margin-top: 6px;
+    font-size: 12px;
+    color: #888;
+}
+
+.dashang-empty {
+    padding: 18px 0;
+    font-size: 14px;
+    color: #999;
+}
